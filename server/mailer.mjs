@@ -120,7 +120,7 @@ function finalDeliverySummary(order) {
   const result = order.finalResult;
   if (result === 'vizinho') return 'Resultado final: recebido por Vizinho — Recebedora: Mariana Alves (vizinha).';
   if (result === 'erro_operacional') return 'Resultado final: pedido não entregue — erro operacional na unidade de distribuição.';
-  if (result === 'retido_alfandega') return 'Simulação — Objeto retido pela alfândega.';
+  if (result === 'retido_alfandega') return 'Objeto retido pela alfândega.';
   if (result === 'destinatario') return 'Resultado final: Pedido entregue ao destinatário.';
   if (result === 'devolvido') return 'Resultado final: pedido devolvido ao remetente.';
   if (result === 'extraviado') return 'Resultado final: objeto extraviado.';

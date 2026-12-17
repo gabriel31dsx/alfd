@@ -1072,7 +1072,7 @@ describe('admin', () => {
 it('encerra a simulação de retenção alfandegária sem registrar entrega', () => {
   const jobs = buildStatusJobs({ finalResult: 'retido_alfandega' });
   assert.equal(jobs.at(-1).status, 'customs_hold');
-  assert.equal(jobs.at(-1).label, 'Simulação — Objeto retido pela alfândega');
+  assert.equal(jobs.at(-1).label, 'Objeto retido pela alfândega');
   assert.ok(!jobs.some(job => job.status === 'delivered'));
 });
 

@@ -13,16 +13,13 @@ output{display:block;color:#186451;font-weight:600}
 </style>
 <main>
 <strong>RASTROCODE · AMBIENTE DE TESTE</strong>
-<h1>Simulação de pagamento</h1>
+<h1>Aviso de pagamento</h1>
 <p>Este é apenas um teste. Não há retenção real e você não precisa pagar nada.</p>
 <p>O botão abaixo apenas mostra como seria a confirmação. Nenhuma transação será realizada.</p>
-<button type="button">Simular confirmação</button>
+<button type="button"> confirmação</button>
 <output aria-live="polite"></output>
 </main>
 <script>
-document.querySelector('button').onclick = function () {
-  this.hidden = true;
-  document.querySelector('output').textContent = 'Simulação concluída. Nenhum valor foi cobrado.';
-};
+
 </script>
 </html>

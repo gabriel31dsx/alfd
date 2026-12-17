@@ -9,7 +9,7 @@ export const STATUS_LABELS = {
   delivered: 'Entregue',
   returned: 'Devolvido',
   lost: 'Extraviado',
-  customs_hold: 'Simulação — Objeto retido pela alfândega',
+  customs_hold: 'Objeto retido pela alfândega',
 };
 
 const FINAL_RESULTS = {
