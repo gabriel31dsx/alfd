@@ -2303,7 +2303,7 @@ function TaxPage() {
 
   return (
     <div className="page">
-      <PageHead title="Simulação de retenção alfandegária" subtitle="Ao atingir o status de retenção, o destinatário recebe esta URL por e-mail com um aviso de simulação. Não há cobrança." />
+      <PageHead title="Aviso retenção alfandegária" subtitle="Ao atingir o status de retenção, o destinatário recebe esta URL por e-mail com um aviso de simulação. Não há cobrança." />
       <Card title="URL de testes">
         <form onSubmit={event => { event.preventDefault(); void save(); }} onChange={() => setMessage("")}>
           <fieldset disabled={busy || !ready} style={{ border: 0, padding: 0, minWidth: 0 }}>

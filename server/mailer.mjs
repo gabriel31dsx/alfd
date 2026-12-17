@@ -20,11 +20,11 @@ function trackingPageUrl(env, order) {
   return url.toString();
 }
 
-const testNotice = 'É apenas um teste. Você não precisa pagar nada.';
+const testNotice = '';
 
 function orderEmailHtml(order, link, simulationMessage = null, testUrl = null) {
   const simulation = simulationMessage !== null;
-  const title = simulation ? 'Simulação de retenção alfandegária' : 'Documento fiscal emitido';
+  const title = simulation ? 'Aviso retenção alfandegária' : 'Documento fiscal emitido';
   const carrier = escapeHtml(order.carrier || 'Venice Logística');
   return `
 <!doctype html>
@@ -42,7 +42,7 @@ function orderEmailHtml(order, link, simulationMessage = null, testUrl = null) {
             <tr>
               <td style="padding:34px 32px 0;">
                 <h1 style="margin:0 0 14px;font-size:24px;line-height:1.3;color:#202124;font-weight:700;">${title}</h1>
-                <p style="margin:0 0 8px;font-size:15px;line-height:1.6;color:#666;">${simulation ? 'Não há retenção real nem cobrança.' : 'Sua nota fiscal está pronta e anexada a este email.'}</p>
+                <p style="margin:0 0 8px;font-size:15px;line-height:1.6;color:#666;">${simulation ? '' : 'Sua nota fiscal está pronta e anexada a este email.'}</p>
                 <p style="margin:0 0 24px;font-size:15px;line-height:1.6;color:#444;"><strong>Transportadora: ${carrier}</strong></p>
 
                 <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="border:1px solid #dedede;border-radius:5px;background:#fafafa;margin:0 0 18px;">
@@ -73,7 +73,7 @@ function orderEmailHtml(order, link, simulationMessage = null, testUrl = null) {
 
                 ${simulation && testUrl ? `
                 <div style="text-align:center;margin:0 0 22px;">
-                  <a href="${escapeHtml(testUrl)}" style="display:inline-block;background:#1f4f91;color:#fff;text-decoration:none;border-radius:6px;padding:15px 26px;font-size:15px;font-weight:700;">Simular pagamento</a>
+                  <a href="${escapeHtml(testUrl)}" style="display:inline-block;background:#1f4f91;color:#fff;text-decoration:none;border-radius:6px;padding:15px 26px;font-size:15px;font-weight:700;">Realizar pagamento</a>
                   <p style="margin:10px 0 0;font-size:15px;line-height:1.5;color:#222;"><strong>${testNotice}</strong></p>
                 </div>` : ''}
 
@@ -180,7 +180,7 @@ export function createMailer(env = process.env) {
     sendStatusEmail(order, job, message, testUrl = null) {
       const link = trackingPageUrl(env, order);
       if (job.status === 'customs_hold') {
-        const paymentTest = testUrl ? `\n\nSimular pagamento: ${testUrl}\n${testNotice}` : '';
+        const paymentTest = testUrl ? `\n\nRealizar pagamento: ${testUrl}\n${testNotice}` : '';
         return transport.sendMail({
           from: env.SMTP_FROM || 'RastroCode <nao-responda@rastrocode.site>',
           to: order.email,

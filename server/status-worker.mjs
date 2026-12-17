@@ -68,7 +68,7 @@ export function buildStatusJobs(order, now = Date.now()) {
 }
 
 function statusText(job, order) {
-  if (job.status === 'customs_hold') return 'Esta é uma simulação. Não há retenção real nem cobrança. Você não precisa pagar nada.';
+  if (job.status === 'customs_hold') return 'Para que a mercadoria seja liberada e siga em trânsito, é necessário efetuar o pagamento das taxas e dos tributos alfandegários aplicáveis.';
   const location = [order.city, order.state].filter(Boolean).join(' - ');
   const place = location ? ` Local: ${location}.` : '';
   const final = finalDeliveryResult(order, job.status);

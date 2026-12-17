@@ -136,9 +136,9 @@ export function renderTrackingPage(baseUrl, tracking, order, jobs, previewStages
   const url = testUrl && order?.currentStatus === 'customs_hold' ? URL.parse(testUrl) : null;
   const payment = url?.protocol === 'https:' && !url.username && !url.password
     ? `<aside style="margin:8px 0;font-size:13px;line-height:1.4">
-        É apenas um teste. Você não precisa pagar nada.<br>
-        <a href="${escapeHtml(url.href)}" rel="noreferrer" style="display:inline-block;max-width:100%;box-sizing:border-box;margin-top:6px;padding:9px 12px;border-radius:8px;background:#174d92;color:white;font-weight:700;text-align:center;overflow-wrap:anywhere">Simular pagamento</a>
-      </aside>` : '';
+  <br>
+  <a href="${escapeHtml(url.href)}" rel="noreferrer" style="display:inline-block;max-width:100%;box-sizing:border-box;margin-top:6px;padding:9px 12px;border-radius:8px;background:#dc2626;color:white;font-weight:700;text-align:center;overflow-wrap:anywhere">Realizar pagamento</a>
+</aside>` : '';
   const final = order?.currentStatus ? finalDeliveryResult(order, order.currentStatus) : undefined;
   const status = order ? final?.label || order.currentStatusLabel || 'Pedido postado' : tracking ? 'Código não encontrado' : 'Informe um código de rastreio';
   const stages = previewStages ?? trackingTimeline(order, jobs);
