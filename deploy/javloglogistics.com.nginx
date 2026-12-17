@@ -1,0 +1,29 @@
+server {
+    listen 80;
+    listen [::]:80;
+    server_name javloglogistics.com;
+
+    proxy_set_header Host $host;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+
+    location = / {
+        return 302 /javlog/$is_args$args;
+    }
+
+    location = /javlog {
+        return 301 /javlog/$is_args$args;
+    }
+
+    location = /javlog/ {
+        proxy_pass http://127.0.0.1:8787;
+    }
+
+    location ~ ^/rastreamento/(rodoipa\.css|javlog-(marca|caminhao)\.webp|splash\.(css|js))$ {
+        proxy_pass http://127.0.0.1:8787;
+    }
+
+    location / {
+        return 404;
+    }
+}

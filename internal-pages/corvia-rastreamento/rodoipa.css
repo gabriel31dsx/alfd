@@ -1,0 +1,112 @@
+:root { color-scheme: light; --forest: #0c2923; --lime: #d6ff54; --paper: #fbf8f4; }
+* { box-sizing: border-box; }
+body { margin: 0; color: var(--forest); background: var(--paper); font: 16px/1.4 Inter, system-ui, sans-serif; }
+a, button, input { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid #5c9822; outline-offset: 4px; }
+.topbar { min-height: clamp(64px, 5.55vw, 85px); padding: 8px 3.4%; display: flex; align-items: center; justify-content: space-between; gap: 16px; background: var(--forest); border-bottom: 1px solid #ffffff2a; }
+.topbar img { width: clamp(130px, 21.2vw, 325px); height: auto; display: block; }
+nav { display: flex; align-items: center; gap: clamp(14px, 4.3vw, 66px); }
+nav a { color: #fff; font-size: clamp(14px, 1.45vw, 22px); text-decoration: none; white-space: nowrap; padding-block: 8px; border-bottom: 3px solid transparent; }
+nav .active { color: var(--lime); border-color: var(--lime); }
+.hero { position: relative; min-height: clamp(330px, 29.55vw, 540px); background: var(--forest); color: #fff; display: flex; align-items: center; }
+.hero-art { position: absolute; inset: 0 0 0 38%; background: url('./rodoipa-caminhao.webp') center / cover no-repeat; clip-path: polygon(11.9% 0, 100% 0, 100% 100%, 0 100%); }
+.hero-content { position: relative; width: 41%; padding: 30px 0 32px 4.1%; }
+.eyebrow { margin: 0 0 8px; color: var(--lime); font-size: clamp(14px, 1.37vw, 22px); font-weight: 750; text-transform: uppercase; }
+h1 { margin: 0; font-size: clamp(39px, 5.35vw, 91px); line-height: .92; letter-spacing: -.05em; font-weight: 850; }
+.intro { margin: 12px 0 24px; font-size: clamp(16px, 1.55vw, 24px); }
+form { width: min(100%, 510px); }
+label { display: block; margin-bottom: 5px; font-size: clamp(16px, 1.25vw, 20px); font-weight: 700; }
+.controls { display: flex; background: #fff; border-radius: 11px; }
+.controls input, .controls button { min-height: 50px; font: inherit; font-size: clamp(16px, 1.5vw, 23px); border: 0; border-radius: 11px; }
+.controls input { flex: 1; min-width: 0; padding: 13px 16px; background: #fff; color: #141719; }
+.controls button { padding: 13px clamp(14px, 1.6vw, 24px); background: var(--lime); color: var(--forest); font-weight: 800; cursor: pointer; }
+.results { padding: clamp(24px, 2.3vw, 38px) 4.1% 44px; }
+.result-header { display: flex; align-items: center; gap: 14px clamp(18px, 2.7vw, 42px); flex-wrap: wrap; }
+.result-header h2 { margin: 0; font-size: clamp(26px, 3.6vw, 57px); font-weight: 850; letter-spacing: -.035em; line-height: 1.12; }
+.result-badge { padding: 8px 18px; border-radius: 18px; background: #defa83; font-size: clamp(15px, 1.5vw, 24px); font-weight: 800; }
+.progress { list-style: none; padding: 0; margin: 36px 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); text-align: center; }
+.progress li { position: relative; padding-inline: 4px; font-size: clamp(13px, 1.45vw, 22px); }
+.progress li:not(:last-child)::after { content: ''; position: absolute; top: 19px; left: 50%; width: 100%; height: 4px; background: #ccc; }
+.progress li.is-complete:not(:last-child)::after { background: #9add11; }
+.progress li[aria-current] { font-weight: 800; }
+.progress-dot { position: relative; z-index: 1; display: grid; place-items: center; width: 42px; height: 42px; margin: 0 auto 5px; border: 4px solid #a8abad; border-radius: 50%; background: var(--paper); }
+.is-complete .progress-dot, [aria-current] .progress-dot { background: var(--lime); border-color: var(--lime); font-weight: 800; }
+[aria-current] .progress-dot::before { content: ''; width: 23px; height: 23px; border-radius: 50%; background: var(--forest); }
+.history h2 { margin: 0 0 10px; font-size: clamp(22px, 2.45vw, 38px); letter-spacing: -.025em; }
+.history-row { display: grid; align-items: center; grid-template-columns: minmax(155px, 1fr) minmax(0, 2.7fr) minmax(120px, .75fr); gap: 20px; padding: 12px 4px; border-bottom: 1px solid #d6d4d2; font-size: clamp(15px, 1.4vw, 22px); }
+.history-row strong { display: block; font-size: clamp(16px, 1.55vw, 24px); }
+.history-row p { margin: 0; }
+.movement { border-left: 1px solid #c8c8c8; padding-left: clamp(14px, 4.2vw, 66px); }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-art { animation: arrival-fade 560ms ease-out both; }
+  .hero-content > * { animation: arrival-rise 460ms cubic-bezier(.2, .65, .3, 1) both; }
+  .hero-content h1 { animation-delay: 70ms; }
+  .hero-content .intro { animation-delay: 130ms; }
+  .hero-content form { animation-delay: 180ms; }
+  .results { animation: arrival-fade 420ms ease-out both; }
+  .hero-content form:focus-within { animation: none; }
+}
+@keyframes arrival-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes arrival-rise {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 720px) {
+  .topbar { padding-inline: 5%; }
+  nav { gap: 12px; }
+  .hero { display: flex; flex-direction: column-reverse; align-items: stretch; }
+  .hero-content { width: auto; padding: 24px 5%; }
+  .hero-art { position: static; clip-path: none; height: clamp(165px, 45vw, 260px); background-position: right center; background-size: max(115%, 415px) auto; }
+  h1 { font-size: clamp(40px, 10vw, 64px); }
+  .intro { margin-bottom: 16px; }
+  .results { padding-inline: 5%; }
+  .progress { margin: 24px 0; }
+  .progress-dot { width: 31px; height: 31px; border-width: 3px; }
+  [aria-current] .progress-dot::before { width: 16px; height: 16px; }
+  .progress li:not(:last-child)::after { top: 14px; height: 3px; }
+  .history-row { grid-template-columns: 1fr 1fr; gap: 4px 12px; }
+  .movement { grid-column: span 2; grid-row: 1; border: 0; padding: 0; }
+}
+@media (max-width: 360px) { .topbar nav a:first-child { display: none; } }
+
+.javlog {
+  --forest: #222327;
+  --lime: #dc1316;
+  --paper: #fff;
+}
+.javlog .topbar { min-height: clamp(64px, 4.7vw, 73px); }
+.javlog .topbar img { width: clamp(118px, 15.45vw, 237px); }
+.javlog nav .active { color: #fff; }
+.javlog .hero { min-height: clamp(320px, 28vw, 500px); }
+.javlog .hero-art {
+  inset-inline-start: 33.6%;
+  background-image: url('./javlog-caminhao.webp');
+  clip-path: polygon(17.8% 0, 100% 0, 100% 100%, 0 100%);
+}
+.javlog .hero-content { padding-inline-start: 4.65%; }
+.javlog h1 { font-size: clamp(38px, 4.5vw, 78px); }
+.javlog .intro { margin-bottom: clamp(22px, 2.25vw, 35px); }
+.javlog form { position: relative; width: min(100%, 470px); }
+.javlog label { position: absolute; left: 20px; top: 7px; color: #222327; font-size: clamp(13px, 1.18vw, 18px); font-weight: 500; }
+.javlog .controls { border: 1px solid #fff; overflow: hidden; }
+.javlog .controls input { padding: 31px 16px 8px 20px; }
+.javlog .controls button { border-radius: 0; color: #fff; padding-inline: clamp(14px, 1.8vw, 29px); }
+.javlog .controls :focus-visible { outline: 2px solid #222327; outline-offset: -4px; }
+.javlog button:focus-visible { outline-color: #fff; }
+.javlog .results { padding-inline: 5.1%; }
+.javlog .result-header h2 { font-size: clamp(26px, 3.25vw, 52px); }
+.javlog .result-badge { display: none; }
+.javlog .progress li.is-complete:not(:last-child)::after { background: var(--lime); }
+.javlog .progress-dot { color: #fff; }
+.javlog .progress li[aria-current] .progress-dot::before { background: #fff; }
+.javlog .history { border: 1px solid #b1b4c1; border-radius: 16px; padding: clamp(13px, 1.6vw, 25px); }
+.javlog .history h2 { font-size: clamp(20px, 1.85vw, 30px); }
+.javlog .history-row:last-child { border-bottom: 0; }
+@media (max-width: 720px) {
+  .javlog .hero-art { clip-path: none; background-size: max(122%, 430px) auto; }
+  .javlog .hero-content { padding-inline: 5%; }
+  .javlog h1 { font-size: clamp(38px, 9vw, 63px); }
+}

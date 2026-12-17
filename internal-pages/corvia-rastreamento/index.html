@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title><!-- BRAND --> | Rastreamento</title>
+    <link rel="stylesheet" href="/rastreamento/styles.css" />
+    <link rel="stylesheet" href="/rastreamento/splash.css" />
+  </head>
+  <body class="<!-- THEME -->">
+    <div class="tracking-splash" hidden aria-hidden="true">
+      <img src="/rastreamento/venice-marca.webp" alt="" width="252" height="53" />
+      <span class="tracking-splash-track"><span></span></span>
+    </div>
+    <script src="/rastreamento/splash.js"></script>
+    <div class="masthead">
+      <header class="topbar">
+        <a class="brand" href="/rastreamento/"><!-- BRAND_LINK --></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="tracking-menu">Menu</button>
+        <nav id="tracking-menu" aria-label="Navegação principal">
+          <a href="/rastreamento/">Início</a>
+          <a href="#tracking-code" class="active" aria-current="page">Rastrear</a>
+          <a class="client-link" href="https://app.rastreio-codex.tech/">Área do Cliente</a>
+        </nav>
+      </header>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">RASTREAMENTO DE ENCOMENDAS</p>
+          <h1>Acompanhe sua entrega<br />em tempo real</h1>
+          <p>Consulte o status da sua encomenda de forma rápida,<br class="desktop-break" /> segura e atualizada.</p>
+          <ul class="hero-features" aria-label="Informações sobre o rastreamento">
+            <li><span aria-hidden="true">◇</span> Envio seguro</li>
+            <li><span aria-hidden="true">ϟ</span> Atualização em tempo real</li>
+            <li><span aria-hidden="true">⬡</span> Mais transparência</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+    <main class="content">
+      <form class="tracking-form" action="/rastreamento/" method="get">
+        <label for="tracking-code">Código de rastreio</label>
+        <div class="tracking-controls">
+          <div class="tracking-input">
+            <span class="barcode" aria-hidden="true"></span>
+            <input id="tracking-code" name="codigo" type="text" value="<!-- TRACKING_CODE -->" placeholder="Digite seu código" required />
+          </div>
+          <button type="submit"><span class="search-icon" aria-hidden="true"></span>Rastrear</button>
+        </div>
+      </form>
+      <article class="summary-card">
+        <div class="summary-icon" aria-hidden="true">📦</div>
+        <div class="summary-copy">
+          <span>CÓDIGO: <!-- SUMMARY_CODE --></span>
+          <strong><!-- TRACKING_STATUS --></strong>
+          <!-- TRACKING_DATE -->
+        </div>
+        <!-- SUMMARY_ART -->
+      </article>
+      <section class="history" aria-label="Histórico de movimentações">
+        <div class="history-head">
+          <div>DATA/HORA</div>
+          <div>STATUS</div>
+          <div>LOCAL</div>
+        </div>
+        <!-- TRACKING_HISTORY -->
+      </section>
+    </main>
+    <script>
+      const menu = document.querySelector('.topbar');
+      const toggle = menu.querySelector('.menu-toggle');
+      const closeMenu = () => toggle.setAttribute('aria-expanded', 'false');
+      toggle.addEventListener('click', () => {
+        toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
+      });
+      menu.querySelector('nav').addEventListener('click', (event) => {
+        if (event.target.closest('a')) closeMenu();
+      });
+      menu.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+          closeMenu();
+          toggle.focus();
+        }
+      });
+    </script>
+  </body>
+</html>

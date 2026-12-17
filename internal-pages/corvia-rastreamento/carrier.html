@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title><!-- CARRIER_NAME --> | Rastreamento</title>
+  <link rel="stylesheet" href="/rastreamento/rodoipa.css" />
+  <link rel="stylesheet" href="/rastreamento/splash.css" />
+</head>
+<body class="<!-- CARRIER_THEME -->">
+  <div class="tracking-splash" hidden aria-hidden="true">
+    <img src="/rastreamento/<!-- CARRIER_THEME -->-marca.webp" alt="" width="<!-- LOGO_WIDTH -->" height="<!-- LOGO_HEIGHT -->" />
+    <span class="tracking-splash-track"><span></span></span>
+  </div>
+  <script src="/rastreamento/splash.js"></script>
+  <header class="topbar">
+    <a href="<!-- CARRIER_PATH -->" aria-label="<!-- CARRIER_NAME --> — Início">
+      <img src="/rastreamento/<!-- CARRIER_THEME -->-marca.webp" alt="<!-- CARRIER_NAME -->" width="<!-- LOGO_WIDTH -->" height="<!-- LOGO_HEIGHT -->" />
+    </a>
+    <nav aria-label="Navegação principal">
+      <a href="<!-- CARRIER_PATH -->">Início</a>
+      <a href="#tracking-code" class="active">Rastrear entrega</a>
+    </nav>
+  </header>
+  <section class="hero" aria-labelledby="page-title">
+    <div class="hero-art" aria-hidden="true"></div>
+    <div class="hero-content">
+      <!-- EYEBROW -->
+      <h1 id="page-title">Acompanhe<br />sua entrega</h1>
+      <p class="intro">Consulte o status da sua encomenda.</p>
+      <form action="<!-- CARRIER_PATH -->#resultado" method="get">
+        <label for="tracking-code">Código de rastreio</label>
+        <div class="controls">
+          <input id="tracking-code" name="codigo" value="<!-- TRACKING_CODE -->" placeholder="Digite seu código" required maxlength="80" autocomplete="off" spellcheck="false" autocapitalize="characters" />
+          <button type="submit">Rastrear</button>
+        </div>
+      </form>
+    </div>
+  </section>
+  <!-- TRACKING_RESULT -->
+</body>
+</html>

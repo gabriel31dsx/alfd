@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulação de pagamento • RastroCode</title>
+<style>
+body{margin:0;display:grid;place-items:center;min-height:100svh;background:#f2f5fa;color:#172c47;font:17px/1.55 system-ui}
+main{max-width:26rem;margin:18px;padding:clamp(22px,5vw,44px);background:white;border-radius:18px;box-shadow:0 10px 40px #19355512}
+strong{color:#186451;font-size:13px;letter-spacing:.1em}
+h1{font-size:28px;line-height:1.2}
+button{background:#1f4f91;color:white;border:none;border-radius:8px;padding:15px;width:100%;font:inherit;cursor:pointer}
+output{display:block;color:#186451;font-weight:600}
+</style>
+<main>
+<strong>RASTROCODE · AMBIENTE DE TESTE</strong>
+<h1>Simulação de pagamento</h1>
+<p>Este é apenas um teste. Não há retenção real e você não precisa pagar nada.</p>
+<p>O botão abaixo apenas mostra como seria a confirmação. Nenhuma transação será realizada.</p>
+<button type="button">Simular confirmação</button>
+<output aria-live="polite"></output>
+</main>
+<script>
+document.querySelector('button').onclick = function () {
+  this.hidden = true;
+  document.querySelector('output').textContent = 'Simulação concluída. Nenhum valor foi cobrado.';
+};
+</script>
+</html>

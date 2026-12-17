@@ -1,0 +1,1702 @@
+[
+  {
+    "url": "https://app.rastrocode.site/",
+    "title": "RastroCode®️ - Gerador de Rastreios",
+    "headings": [
+      {
+        "level": "h3",
+        "text": "Painel de usuário"
+      }
+    ],
+    "buttons": [
+      "ACESSAR"
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "email",
+        "label": "email",
+        "value": ""
+      },
+      {
+        "tag": "input",
+        "type": "password",
+        "label": "password",
+        "value": ""
+      },
+      {
+        "tag": "input",
+        "type": "checkbox",
+        "label": "remember",
+        "value": "on"
+      }
+    ],
+    "links": [
+      {
+        "text": "",
+        "href": "https://app.rastrocode.site/"
+      },
+      {
+        "text": "Esqueceu sua senha?",
+        "href": "https://app.rastrocode.site/forgot-password"
+      },
+      {
+        "text": "Criar nova conta",
+        "href": "https://app.rastrocode.site/cadastrar"
+      }
+    ],
+    "tables": [],
+    "alerts": [],
+    "bodySample": "Painel de usuário Insira seus dados de acesso Email Senha Lembrar de mim Esqueceu sua senha? ACESSAR ou Não tem uma conta ainda? Criar nova conta",
+    "name": "Login",
+    "path": "/",
+    "screenshot": "screenshots/login.png"
+  },
+  {
+    "url": "https://app.rastrocode.site/dashboard",
+    "title": "RastroCode®️ - Gerador de Rastreios",
+    "headings": [
+      {
+        "level": "h3",
+        "text": "digitalbusiness777"
+      },
+      {
+        "level": "h2",
+        "text": "Chat de atendimento com IA"
+      },
+      {
+        "level": "h3",
+        "text": "CRÉDITOS DISPONÍVEIS"
+      },
+      {
+        "level": "h3",
+        "text": "ENVIOS PENDENTES"
+      },
+      {
+        "level": "h3",
+        "text": "PEDIDOS HOJE"
+      },
+      {
+        "level": "h3",
+        "text": "FATURAMENTO TOTAL"
+      },
+      {
+        "level": "h3",
+        "text": "FATURAMENTO HOJE"
+      },
+      {
+        "level": "h2",
+        "text": "Resumo de Pedidos"
+      },
+      {
+        "level": "h2",
+        "text": "Pedidos Recentes"
+      }
+    ],
+    "buttons": [
+      "3",
+      "Entendi"
+    ],
+    "inputs": [],
+    "links": [
+      {
+        "text": "",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Dashboard",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Afiliados",
+        "href": "https://app.rastrocode.site/indique"
+      },
+      {
+        "text": "Nova Recarga",
+        "href": "https://app.rastrocode.site/novarecarga"
+      },
+      {
+        "text": "Histórico",
+        "href": "https://app.rastrocode.site/extract"
+      },
+      {
+        "text": "Envios",
+        "href": "https://app.rastrocode.site/envios"
+      },
+      {
+        "text": "Pedidos Manuais",
+        "href": "https://app.rastrocode.site/pedidos-manuais"
+      },
+      {
+        "text": "Integrações",
+        "href": "https://app.rastrocode.site/integracoes"
+      },
+      {
+        "text": "Nota Fiscal",
+        "href": "https://app.rastrocode.site/dados-nf"
+      },
+      {
+        "text": "Postagem",
+        "href": "https://app.rastrocode.site/postagem"
+      },
+      {
+        "text": "Taxação",
+        "href": "https://app.rastrocode.site/taxacao"
+      },
+      {
+        "text": "Widget",
+        "href": "https://app.rastrocode.site/widget-config"
+      },
+      {
+        "text": "Api WhatsApp",
+        "href": "https://app.rastrocode.site/zapi/config"
+      },
+      {
+        "text": "digitalbusiness777",
+        "href": "https://app.rastrocode.site/dashboard#"
+      },
+      {
+        "text": "Ver Todos →",
+        "href": "https://app.rastrocode.site/envios"
+      },
+      {
+        "text": "Suporte Individual Tire suas dúvidas aqui",
+        "href": "https://wa.me/5511972073886?text=Vim%20do%20site%20e%20preciso%20de%20suporte"
+      },
+      {
+        "text": "Comunidade RastroCode Networking e avisos importantes",
+        "href": "https://chat.whatsapp.com/KXXZPw6Ru7T4SbKnTfLxKt"
+      }
+    ],
+    "tables": [],
+    "alerts": [],
+    "bodySample": "3 digitalbusiness777 👋 Olá digitalbusiness777, bem-vindo! NOVIDADE Chat de atendimento com IA Menos suporte pra você: o chat já responde o lead na hora. Entendi CRÉDITOS DISPONÍVEIS 166 ENVIOS PENDENTES 0 PEDIDOS HOJE 0 Pagos aprovados FATURAMENTO TOTAL R$ 145.850,00 1650 pedidos processados FATURAMENTO HOJE R$ 0,00 Vendas aprovadas hoje Resumo de Pedidos Faturamento dos últimos 7 dias 1 pedido R$ 32,23 Faturamento por dia (últimos 7 dias) R$32 R$21 R$11 R$0 Qui 24/09 Sex 25/09 Sáb 26/09 Dom 27/09 Seg 28/09 Ter 29/09 Qua 30/09 - pedidos Pedidos Recentes Acompanhe seus pedidos mais recentes Ver Todos → ID CLIENTE PRODUTO RASTREIO VALOR #851672 gabriel dias diassilvag31@gmail.com wdawdw há 4 dias JLSFQPN3E4BR R$ 32,23 #601905 DEIVISON SATELES OLIVEIRA deivisonoliveira366@gmail.com Kit Best Seller - 11 Tipos de Queij... há 9 meses DM6359697021BR R$ 104,69 #601814 eliana gerbis elianagerbis@gmail.com Cesta De Presente 3 Queijos + Vinho... há 9 meses DM4007932921BR R$ 64,71 #599151 Jessica Faria Teixeira jessicafariateixeira@gmail.com CESTA DE PRESENTE ESPECIAL - 2 QUEI... há 9 meses DM9257003084BR R$ 223,38 #585743 César Augusto Dias Bassan cesarbassan@gmail.com Caixa de Presente com os 8 Melhores... há 9 meses DM9210233815BR R$ 109,66 Suporte Individual Tire suas dúvidas aqui Comunidade RastroCode Networking e avisos importantes",
+    "name": "Dashboard",
+    "path": "/dashboard",
+    "screenshot": "screenshots/dashboard.png"
+  },
+  {
+    "url": "https://app.rastrocode.site/indique",
+    "title": "RastroCode®️ - Gerador de Rastreios",
+    "headings": [
+      {
+        "level": "h3",
+        "text": "digitalbusiness777"
+      },
+      {
+        "level": "h2",
+        "text": "Indique e Ganhe"
+      },
+      {
+        "level": "h3",
+        "text": "Seu Link de Indicação"
+      },
+      {
+        "level": "h2",
+        "text": "Meus Indicados"
+      },
+      {
+        "level": "h3",
+        "text": "Nenhum indicado ainda"
+      }
+    ],
+    "buttons": [
+      "3",
+      "Copiar Link",
+      "Compartilhar Link"
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "referralLink",
+        "value": "https://app.rastrocode.site/cadastrar/digitalbusiness777"
+      }
+    ],
+    "links": [
+      {
+        "text": "",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Dashboard",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Afiliados",
+        "href": "https://app.rastrocode.site/indique"
+      },
+      {
+        "text": "Nova Recarga",
+        "href": "https://app.rastrocode.site/novarecarga"
+      },
+      {
+        "text": "Histórico",
+        "href": "https://app.rastrocode.site/extract"
+      },
+      {
+        "text": "Envios",
+        "href": "https://app.rastrocode.site/envios"
+      },
+      {
+        "text": "Pedidos Manuais",
+        "href": "https://app.rastrocode.site/pedidos-manuais"
+      },
+      {
+        "text": "Integrações",
+        "href": "https://app.rastrocode.site/integracoes"
+      },
+      {
+        "text": "Nota Fiscal",
+        "href": "https://app.rastrocode.site/dados-nf"
+      },
+      {
+        "text": "Postagem",
+        "href": "https://app.rastrocode.site/postagem"
+      },
+      {
+        "text": "Taxação",
+        "href": "https://app.rastrocode.site/taxacao"
+      },
+      {
+        "text": "Widget",
+        "href": "https://app.rastrocode.site/widget-config"
+      },
+      {
+        "text": "Api WhatsApp",
+        "href": "https://app.rastrocode.site/zapi/config"
+      },
+      {
+        "text": "digitalbusiness777",
+        "href": "https://app.rastrocode.site/indique#"
+      },
+      {
+        "text": "Suporte Individual Tire suas dúvidas aqui",
+        "href": "https://wa.me/5511972073886?text=Vim%20do%20site%20e%20preciso%20de%20suporte"
+      },
+      {
+        "text": "Comunidade RastroCode Networking e avisos importantes",
+        "href": "https://chat.whatsapp.com/KXXZPw6Ru7T4SbKnTfLxKt"
+      }
+    ],
+    "tables": [],
+    "alerts": [],
+    "bodySample": "3 digitalbusiness777 Indique e Ganhe Indique novos usuários e receba 20% de comissão sobre todas as recargas deles TOTAL DE INDICADOS 0 TAXA DE COMISSÃO 20% PROGRAMA Ativo Seu Link de Indicação Compartilhe este link para indicar novos usuários Copiar Link Você recebe 20% em créditos sobre cada recarga do seu indicado Exemplo: Indicado recarrega 100 créditos = você ganha 20 créditos Os créditos são adicionados automaticamente ao seu saldo Meus Indicados Acompanhe todos os usuários indicados por você 0 indicados Nenhum indicado ainda Compartilhe seu link e comece a ganhar comissões! Compartilhar Link Suporte Individual Tire suas dúvidas aqui Comunidade RastroCode Networking e avisos importantes",
+    "name": "Afiliados",
+    "path": "/indique",
+    "screenshot": "screenshots/indique.png"
+  },
+  {
+    "url": "https://app.rastrocode.site/novarecarga",
+    "title": "RastroCode®️ - Gerador de Rastreios",
+    "headings": [
+      {
+        "level": "h3",
+        "text": "digitalbusiness777"
+      },
+      {
+        "level": "h2",
+        "text": "Recarga de Créditos"
+      },
+      {
+        "level": "h3",
+        "text": "Pagamento via PIX"
+      }
+    ],
+    "buttons": [
+      "3",
+      "Pacotes de Créditos",
+      "Planos Mensais",
+      "Recarregar →",
+      "Recarregar →",
+      "Recarregar →",
+      "Recarregar →",
+      "Recarregar →"
+    ],
+    "inputs": [],
+    "links": [
+      {
+        "text": "",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Dashboard",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Afiliados",
+        "href": "https://app.rastrocode.site/indique"
+      },
+      {
+        "text": "Nova Recarga",
+        "href": "https://app.rastrocode.site/novarecarga"
+      },
+      {
+        "text": "Histórico",
+        "href": "https://app.rastrocode.site/extract"
+      },
+      {
+        "text": "Envios",
+        "href": "https://app.rastrocode.site/envios"
+      },
+      {
+        "text": "Pedidos Manuais",
+        "href": "https://app.rastrocode.site/pedidos-manuais"
+      },
+      {
+        "text": "Integrações",
+        "href": "https://app.rastrocode.site/integracoes"
+      },
+      {
+        "text": "Nota Fiscal",
+        "href": "https://app.rastrocode.site/dados-nf"
+      },
+      {
+        "text": "Postagem",
+        "href": "https://app.rastrocode.site/postagem"
+      },
+      {
+        "text": "Taxação",
+        "href": "https://app.rastrocode.site/taxacao"
+      },
+      {
+        "text": "Widget",
+        "href": "https://app.rastrocode.site/widget-config"
+      },
+      {
+        "text": "Api WhatsApp",
+        "href": "https://app.rastrocode.site/zapi/config"
+      },
+      {
+        "text": "digitalbusiness777",
+        "href": "https://app.rastrocode.site/novarecarga#"
+      },
+      {
+        "text": "Suporte Individual Tire suas dúvidas aqui",
+        "href": "https://wa.me/5511972073886?text=Vim%20do%20site%20e%20preciso%20de%20suporte"
+      },
+      {
+        "text": "Comunidade RastroCode Networking e avisos importantes",
+        "href": "https://chat.whatsapp.com/KXXZPw6Ru7T4SbKnTfLxKt"
+      }
+    ],
+    "tables": [],
+    "alerts": [],
+    "bodySample": "3 digitalbusiness777 Recarga de Créditos Pacotes de Créditos Planos Mensais 50 créditos Ideal para começar R$ 79,00 Você recebe 50 créditos Recarregar → 100 + 10 bônus Uso regular R$ 149,00 Você recebe 110 créditos Recarregar → POPULAR 250 + 30 bônus Pacote popular R$ 349,00 Você recebe 280 créditos Recarregar → RECOMENDADO 500 + 80 bônus Crescimento R$ 649,00 Você recebe 580 créditos Recarregar → ESCALADO 1000 + 210 bônus Máximo desempenho R$ 1.190,00 Você recebe 1.210 créditos Recarregar → Pagamento via PIX Após selecionar um pacote, você receberá o QR Code para pagamento instantâneo via PIX. Os créditos são adicionados automaticamente à sua conta. Suporte Individual Tire suas dúvidas aqui Comunidade RastroCode Networking e avisos importantes",
+    "name": "Nova Recarga",
+    "path": "/novarecarga",
+    "screenshot": "screenshots/novarecarga.png"
+  },
+  {
+    "url": "https://app.rastrocode.site/extract",
+    "title": "RastroCode®️ - Gerador de Rastreios",
+    "headings": [
+      {
+        "level": "h3",
+        "text": "digitalbusiness777"
+      },
+      {
+        "level": "h2",
+        "text": "Histórico de créditos"
+      }
+    ],
+    "buttons": [
+      "3"
+    ],
+    "inputs": [],
+    "links": [
+      {
+        "text": "",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Dashboard",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Afiliados",
+        "href": "https://app.rastrocode.site/indique"
+      },
+      {
+        "text": "Nova Recarga",
+        "href": "https://app.rastrocode.site/novarecarga"
+      },
+      {
+        "text": "Histórico",
+        "href": "https://app.rastrocode.site/extract"
+      },
+      {
+        "text": "Envios",
+        "href": "https://app.rastrocode.site/envios"
+      },
+      {
+        "text": "Pedidos Manuais",
+        "href": "https://app.rastrocode.site/pedidos-manuais"
+      },
+      {
+        "text": "Integrações",
+        "href": "https://app.rastrocode.site/integracoes"
+      },
+      {
+        "text": "Nota Fiscal",
+        "href": "https://app.rastrocode.site/dados-nf"
+      },
+      {
+        "text": "Postagem",
+        "href": "https://app.rastrocode.site/postagem"
+      },
+      {
+        "text": "Taxação",
+        "href": "https://app.rastrocode.site/taxacao"
+      },
+      {
+        "text": "Widget",
+        "href": "https://app.rastrocode.site/widget-config"
+      },
+      {
+        "text": "Api WhatsApp",
+        "href": "https://app.rastrocode.site/zapi/config"
+      },
+      {
+        "text": "digitalbusiness777",
+        "href": "https://app.rastrocode.site/extract#"
+      },
+      {
+        "text": "Suporte Individual Tire suas dúvidas aqui",
+        "href": "https://wa.me/5511972073886?text=Vim%20do%20site%20e%20preciso%20de%20suporte"
+      },
+      {
+        "text": "Comunidade RastroCode Networking e avisos importantes",
+        "href": "https://chat.whatsapp.com/KXXZPw6Ru7T4SbKnTfLxKt"
+      }
+    ],
+    "tables": [
+      {
+        "headers": [
+          "Descrição",
+          "Créditos",
+          "Data"
+        ],
+        "rows": [
+          [
+            "Recarga via PIX (pendente)",
+            "+50",
+            "25/09/2026 21:38"
+          ],
+          [
+            "Recarga via PIX",
+            "+280",
+            "22/11/2025 10:05"
+          ],
+          [
+            "Recarga via PIX",
+            "+110",
+            "21/11/2025 11:55"
+          ],
+          [
+            "Recarga via PIX",
+            "+110",
+            "20/11/2025 14:31"
+          ],
+          [
+            "Recarga via PIX",
+            "+280",
+            "18/11/2025 16:43"
+          ]
+        ]
+      }
+    ],
+    "alerts": [],
+    "bodySample": "3 digitalbusiness777 Histórico de créditos Veja todas as movimentações de créditos em sua conta. Descrição Créditos Data Recarga via PIX (pendente) +50 25/09/2026 21:38 Recarga via PIX +280 22/11/2025 10:05 Recarga via PIX +110 21/11/2025 11:55 Recarga via PIX +110 20/11/2025 14:31 Recarga via PIX +280 18/11/2025 16:43 Recarga via PIX +280 16/11/2025 12:18 Recarga via PIX +110 15/11/2025 20:01 Recarga via PIX +110 15/11/2025 13:12 Recarga via PIX +110 15/11/2025 00:05 Recarga via PIX +110 14/11/2025 11:36 Recarga via PIX +110 13/11/2025 09:37 Recarga via PIX +110 12/11/2025 13:18 Recarga via PIX +110 11/11/2025 02:05 Bônus de boas-vindas após verificação de email +10 11/11/2025 01:19 Suporte Individual Tire suas dúvidas aqui Comunidade RastroCode Networking e avisos importantes",
+    "name": "Historico",
+    "path": "/extract",
+    "screenshot": "screenshots/extract.png"
+  },
+  {
+    "url": "https://app.rastrocode.site/envios",
+    "title": "RastroCode®️ - Gerador de Rastreios",
+    "headings": [
+      {
+        "level": "h3",
+        "text": "digitalbusiness777"
+      },
+      {
+        "level": "h2",
+        "text": "Envios"
+      },
+      {
+        "level": "h3",
+        "text": "Todos os Envios"
+      }
+    ],
+    "buttons": [
+      "3",
+      "🔍 Filtrar",
+      "💬 Enviar",
+      "Detalhes",
+      "💬 Enviar",
+      "Detalhes",
+      "💬 Enviar",
+      "Detalhes",
+      "💬 Enviar",
+      "Detalhes",
+      "💬 Enviar",
+      "Detalhes",
+      "💬 Enviar",
+      "Detalhes",
+      "💬 Enviar",
+      "Detalhes",
+      "💬 Enviar",
+      "Detalhes",
+      "💬 Enviar",
+      "Detalhes",
+      "💬 Enviar",
+      "Detalhes"
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "date",
+        "label": "start_date",
+        "value": ""
+      },
+      {
+        "tag": "input",
+        "type": "date",
+        "label": "end_date",
+        "value": ""
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "Nome ou e-mail do cliente...",
+        "value": ""
+      }
+    ],
+    "links": [
+      {
+        "text": "",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Dashboard",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Afiliados",
+        "href": "https://app.rastrocode.site/indique"
+      },
+      {
+        "text": "Nova Recarga",
+        "href": "https://app.rastrocode.site/novarecarga"
+      },
+      {
+        "text": "Histórico",
+        "href": "https://app.rastrocode.site/extract"
+      },
+      {
+        "text": "Envios",
+        "href": "https://app.rastrocode.site/envios"
+      },
+      {
+        "text": "Pedidos Manuais",
+        "href": "https://app.rastrocode.site/pedidos-manuais"
+      },
+      {
+        "text": "Integrações",
+        "href": "https://app.rastrocode.site/integracoes"
+      },
+      {
+        "text": "Nota Fiscal",
+        "href": "https://app.rastrocode.site/dados-nf"
+      },
+      {
+        "text": "Postagem",
+        "href": "https://app.rastrocode.site/postagem"
+      },
+      {
+        "text": "Taxação",
+        "href": "https://app.rastrocode.site/taxacao"
+      },
+      {
+        "text": "Widget",
+        "href": "https://app.rastrocode.site/widget-config"
+      },
+      {
+        "text": "Api WhatsApp",
+        "href": "https://app.rastrocode.site/zapi/config"
+      },
+      {
+        "text": "digitalbusiness777",
+        "href": "https://app.rastrocode.site/envios#"
+      },
+      {
+        "text": "❌ Limpar",
+        "href": "https://app.rastrocode.site/envios"
+      },
+      {
+        "text": "JLSFQPN3E4BR",
+        "href": "https://jadvialogistica.com/rastreio?codigo=JLSFQPN3E4BR"
+      },
+      {
+        "text": "Ver NFE",
+        "href": "https://app.rastrocode.site/nfepreview/851672"
+      },
+      {
+        "text": "DM6359697021BR",
+        "href": "https://jadvialogistica.com/rastreio?codigo=DM6359697021BR"
+      },
+      {
+        "text": "Ver NFE",
+        "href": "https://app.rastrocode.site/nfepreview/601905"
+      },
+      {
+        "text": "DM4007932921BR",
+        "href": "https://jadvialogistica.com/rastreio?codigo=DM4007932921BR"
+      },
+      {
+        "text": "Ver NFE",
+        "href": "https://app.rastrocode.site/nfepreview/601814"
+      },
+      {
+        "text": "DM9257003084BR",
+        "href": "https://jadvialogistica.com/rastreio?codigo=DM9257003084BR"
+      },
+      {
+        "text": "Ver NFE",
+        "href": "https://app.rastrocode.site/nfepreview/599151"
+      },
+      {
+        "text": "DM9210233815BR",
+        "href": "https://jadvialogistica.com/rastreio?codigo=DM9210233815BR"
+      },
+      {
+        "text": "Ver NFE",
+        "href": "https://app.rastrocode.site/nfepreview/585743"
+      },
+      {
+        "text": "DM2900606953BR",
+        "href": "https://jadvialogistica.com/rastreio?codigo=DM2900606953BR"
+      },
+      {
+        "text": "Ver NFE",
+        "href": "https://app.rastrocode.site/nfepreview/582057"
+      },
+      {
+        "text": "DM1217634407BR",
+        "href": "https://jadvialogistica.com/rastreio?codigo=DM1217634407BR"
+      },
+      {
+        "text": "Ver NFE",
+        "href": "https://app.rastrocode.site/nfepreview/572774"
+      },
+      {
+        "text": "DM6400302511BR",
+        "href": "https://jadvialogistica.com/rastreio?codigo=DM6400302511BR"
+      },
+      {
+        "text": "Ver NFE",
+        "href": "https://app.rastrocode.site/nfepreview/570561"
+      },
+      {
+        "text": "DM6817452650BR",
+        "href": "https://jadvialogistica.com/rastreio?codigo=DM6817452650BR"
+      },
+      {
+        "text": "Ver NFE",
+        "href": "https://app.rastrocode.site/nfepreview/570299"
+      },
+      {
+        "text": "DM9726227005BR",
+        "href": "https://jadvialogistica.com/rastreio?codigo=DM9726227005BR"
+      },
+      {
+        "text": "Ver NFE",
+        "href": "https://app.rastrocode.site/nfepreview/563812"
+      },
+      {
+        "text": "Próximo »",
+        "href": "https://app.rastrocode.site/envios?page=2"
+      }
+    ],
+    "tables": [
+      {
+        "headers": [
+          "CLIENTE",
+          "PRODUTOS",
+          "VALOR",
+          "DATA",
+          "RASTREIO",
+          "NFE",
+          "E-MAIL",
+          "WHATSAPP",
+          "AÇÕES"
+        ],
+        "rows": [
+          [
+            "gabriel dias diassilvag31@gmail.com",
+            "wdawdw",
+            "R$ 32,23",
+            "25/09/2026 21:44",
+            "JLSFQPN3E4BR",
+            "Ver NFE",
+            "✅ Enviado",
+            "💬 Enviar",
+            "Detalhes"
+          ],
+          [
+            "DEIVISON SATELES OLIVEIRA deivisonoliveira366@gmail.com",
+            "Kit Best Seller - 11 Tipos de Queijos + Vinho Malbec Brinde, CESTA 1 - 3 QUEIJOS CREMOSOS + MEL ESPECIAL + GELÉIA",
+            "R$ 104,69",
+            "06/12/2025 10:10",
+            "DM6359697021BR",
+            "Ver NFE",
+            "✅ Enviado",
+            "💬 Enviar",
+            "Detalhes"
+          ],
+          [
+            "eliana gerbis elianagerbis@gmail.com",
+            "Cesta De Presente 3 Queijos + Vinho Merlot + Copa+ Antepasto",
+            "R$ 64,71",
+            "06/12/2025 09:54",
+            "DM4007932921BR",
+            "Ver NFE",
+            "✅ Enviado",
+            "💬 Enviar",
+            "Detalhes"
+          ],
+          [
+            "Jessica Faria Teixeira jessicafariateixeira@gmail.com",
+            "CESTA DE PRESENTE ESPECIAL - 2 QUEIJOS CREMOSOS + GELÉIA + GRISSINI, Caixa de Presente com os 8 Melhores Queijos Artesanais Brasileiros de 2025 + Geléia + Grissini, CESTA 1 - 3 QUEIJOS CREMOSOS + MEL ESPECIAL + GELÉIA, Vinho Malbec 1ª Compra",
+            "R$ 223,38",
+            "05/12/2025 21:16",
+            "DM9257003084BR",
+            "Ver NFE",
+            "✅ Enviado",
+            "💬 Enviar",
+            "Detalhes"
+          ],
+          [
+            "César Augusto Dias Bassan cesarbassan@gmail.com",
+            "Caixa de Presente com os 8 Melhores Queijos Artesanais Brasileiros de 2025 + Geléia + Grissini, CESTA 1 - 3 QUEIJOS CREMOSOS + MEL ESPECIAL + GELÉIA, Vinho Malbec 1ª Compra",
+            "R$ 109,66",
+            "03/12/2025 17:49",
+            "DM9210233815BR",
+            "Ver NFE",
+            "✅ Enviado",
+            "💬 Enviar",
+            "Detalhes"
+          ]
+        ]
+      }
+    ],
+    "alerts": [],
+    "bodySample": "3 digitalbusiness777 Envios Gerencie todos os seus envios e rastreamentos TOTAL DE ENVIOS 1674 AGUARDANDO ENVIO 0 POSTADOS 1674 DATA INICIAL DATA FINAL CLIENTE 🔍 Filtrar ❌ Limpar Todos os Envios 1674 envios encontrados • Valor total: R$ 153.874,03 CLIENTE PRODUTOS VALOR DATA RASTREIO NFE E-MAIL WHATSAPP AÇÕES gabriel dias diassilvag31@gmail.com wdawdw R$ 32,23 25/09/2026 21:44 JLSFQPN3E4BR Ver NFE ✅ Enviado 💬 Enviar Detalhes DEIVISON SATELES OLIVEIRA deivisonoliveira366@gmail.com Kit Best Seller - 11 Tipos de Queijos + Vinho Malbec Brinde, CESTA 1 - 3 QUEIJOS CREMOSOS + MEL ESPECIAL + GELÉIA R$ 104,69 06/12/2025 10:10 DM6359697021BR Ver NFE ✅ Enviado 💬 Enviar Detalhes eliana gerbis elianagerbis@gmail.com Cesta De Presente 3 Queijos + Vinho Merlot + Copa+ Antepasto R$ 64,71 06/12/2025 09:54 DM4007932921BR Ver NFE ✅ Enviado 💬 Enviar Detalhes Jessica Faria Teixeira jessicafariateixeira@gmail.com CESTA DE PRESENTE ESPECIAL - 2 QUEIJOS CREMOSOS + GELÉIA + GRISSINI, Caixa de Presente com os 8 Melhores Queijos Artesanais Brasileiros de 2025 + Geléia + Grissini, CESTA 1 - 3 QUEIJOS CREMOSOS + MEL ESPECIAL + GELÉIA, Vinho Malbec 1ª Compra R$ 223,38 05/12/2025 21:16 DM9257003084BR Ver NFE ✅ Enviado 💬 Enviar Detalhes César Augusto Dias Bassan cesarbassan@gmail.com Caixa de Presente com os 8 Melhores Queijos Artesanais Brasileiros de 2025 + Geléia + Grissini, CESTA 1 - 3 QUEIJOS CREMOSOS + MEL ESPECIAL + GELÉIA, Vinho Malbec 1ª Compra R$ 109,66 03/12/2025 17:49 DM9210233815BR Ver NFE ✅ Enviado 💬 Enviar Detalhes Carlos Eduardo Silva carloseduardosilva61@gmail.com Kit Best Seller - 11 Tipos de Queijos + Vinho Malbec Brinde R$ 71,91 02/12/2025 20:42 DM2900606953BR Ver NFE ✅ Enviado 💬 Enviar Detalhes Deivisson Fernandes deivissonfernandes@live.com Seleção 5 Queijos Cremosos + BRINDE Grissini de Parmesão, CESTA 1 - 3 QUEIJOS CREMOSOS + MEL ESPECIAL + GELÉIA R$ 101,99 29/11/2025 04:43 DM1217634407BR Ver NFE ✅ Enviado 💬 Enviar Detalhes Claudia Angélica M Silva claudiaangelica13@hotmail.com Kit Best Seller - 11 Tipos de Queijos + Vinho Malbec Brinde, Kit 3 Manteigas 500g (Real + Turvo + Patricia), CESTA 1 - 3 QUEIJOS CREMOSOS + MEL ESPECIAL + GELÉIA R$ 142,10 27/11/2025 17:18 DM6400302511BR Ver NFE ✅ Enviado 💬 Enviar Detalhes André Paulo Rodrigues de Carvalho andrepcarvalho53@gmail.com Kit Best Seller - 11 Tipos de Queijos + Vinho Malbec Brinde R$ 71,91 27/11/2025 14:34 DM6817452650BR Ver NFE ✅ Enviado 💬 Enviar Detalhes Jean Claude Evrard jean_claude_evrard@yahoo.com Caixa de Presente com os 8 Melhores Queijos Artesanais Brasileiros de 2025 + Geléia + Grissini R$ 77,31 24/11/2025 16:38 DM9726227005BR Ver NFE ✅ Enviado 💬 Enviar Detalhes « Anterior Próximo »",
+    "name": "Envios",
+    "path": "/envios",
+    "screenshot": "screenshots/envios.png"
+  },
+  {
+    "url": "https://app.rastrocode.site/pedidos-manuais",
+    "title": "RastroCode®️ - Gerador de Rastreios",
+    "headings": [
+      {
+        "level": "h3",
+        "text": "digitalbusiness777"
+      },
+      {
+        "level": "h2",
+        "text": "Pedidos Manuais"
+      },
+      {
+        "level": "h3",
+        "text": "Histórico de Pedidos Manuais"
+      }
+    ],
+    "buttons": [
+      "3",
+      "Importar CSV",
+      "Criar Pedido"
+    ],
+    "inputs": [],
+    "links": [
+      {
+        "text": "",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Dashboard",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Afiliados",
+        "href": "https://app.rastrocode.site/indique"
+      },
+      {
+        "text": "Nova Recarga",
+        "href": "https://app.rastrocode.site/novarecarga"
+      },
+      {
+        "text": "Histórico",
+        "href": "https://app.rastrocode.site/extract"
+      },
+      {
+        "text": "Envios",
+        "href": "https://app.rastrocode.site/envios"
+      },
+      {
+        "text": "Pedidos Manuais",
+        "href": "https://app.rastrocode.site/pedidos-manuais"
+      },
+      {
+        "text": "Integrações",
+        "href": "https://app.rastrocode.site/integracoes"
+      },
+      {
+        "text": "Nota Fiscal",
+        "href": "https://app.rastrocode.site/dados-nf"
+      },
+      {
+        "text": "Postagem",
+        "href": "https://app.rastrocode.site/postagem"
+      },
+      {
+        "text": "Taxação",
+        "href": "https://app.rastrocode.site/taxacao"
+      },
+      {
+        "text": "Widget",
+        "href": "https://app.rastrocode.site/widget-config"
+      },
+      {
+        "text": "Api WhatsApp",
+        "href": "https://app.rastrocode.site/zapi/config"
+      },
+      {
+        "text": "digitalbusiness777",
+        "href": "https://app.rastrocode.site/pedidos-manuais#"
+      },
+      {
+        "text": "JLSFQPN3E4BR",
+        "href": "https://jadvialogistica.com/rastreio?codigo=JLSFQPN3E4BR"
+      }
+    ],
+    "tables": [
+      {
+        "headers": [
+          "CLIENTE",
+          "PRODUTOS",
+          "VALOR",
+          "DATA",
+          "CÓDIGO DE RASTREIO",
+          "NFE",
+          "E-MAIL RASTREIO"
+        ],
+        "rows": [
+          [
+            "gabriel dias diassilvag31@gmail.com",
+            "wdawdw (1x)",
+            "R$ 32,23",
+            "25/09/2026 21:44",
+            "JLSFQPN3E4BR",
+            "Enviado",
+            "Enviado"
+          ]
+        ]
+      }
+    ],
+    "alerts": [],
+    "bodySample": "3 digitalbusiness777 Pedidos Manuais Crie e gerencie pedidos sem integração com plataformas 1 TOTAL DE PEDIDOS R$ 32,23 VALOR TOTAL Histórico de Pedidos Manuais Total: 1 Importar CSV Criar Pedido CLIENTE PRODUTOS VALOR DATA CÓDIGO DE RASTREIO NFE E-MAIL RASTREIO gabriel dias diassilvag31@gmail.com wdawdw (1x) R$ 32,23 25/09/2026 21:44 JLSFQPN3E4BR Enviado Enviado",
+    "name": "Pedidos Manuais",
+    "path": "/pedidos-manuais",
+    "screenshot": "screenshots/pedidos-manuais.png"
+  },
+  {
+    "url": "https://app.rastrocode.site/integracoes",
+    "title": "RastroCode®️ - Gerador de Rastreios",
+    "headings": [
+      {
+        "level": "h3",
+        "text": "digitalbusiness777"
+      },
+      {
+        "level": "h1",
+        "text": "Integrações"
+      },
+      {
+        "level": "h2",
+        "text": "PLATAFORMAS DISPONÍVEIS"
+      },
+      {
+        "level": "h3",
+        "text": "Shopify"
+      },
+      {
+        "level": "h3",
+        "text": "Checkouts"
+      },
+      {
+        "level": "h3",
+        "text": "API Pública"
+      },
+      {
+        "level": "h2",
+        "text": "STATUS DAS INTEGRAÇÕES"
+      }
+    ],
+    "buttons": [
+      "3"
+    ],
+    "inputs": [],
+    "links": [
+      {
+        "text": "",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Dashboard",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Afiliados",
+        "href": "https://app.rastrocode.site/indique"
+      },
+      {
+        "text": "Nova Recarga",
+        "href": "https://app.rastrocode.site/novarecarga"
+      },
+      {
+        "text": "Histórico",
+        "href": "https://app.rastrocode.site/extract"
+      },
+      {
+        "text": "Envios",
+        "href": "https://app.rastrocode.site/envios"
+      },
+      {
+        "text": "Pedidos Manuais",
+        "href": "https://app.rastrocode.site/pedidos-manuais"
+      },
+      {
+        "text": "Integrações",
+        "href": "https://app.rastrocode.site/integracoes"
+      },
+      {
+        "text": "Nota Fiscal",
+        "href": "https://app.rastrocode.site/dados-nf"
+      },
+      {
+        "text": "Postagem",
+        "href": "https://app.rastrocode.site/postagem"
+      },
+      {
+        "text": "Taxação",
+        "href": "https://app.rastrocode.site/taxacao"
+      },
+      {
+        "text": "Widget",
+        "href": "https://app.rastrocode.site/widget-config"
+      },
+      {
+        "text": "Api WhatsApp",
+        "href": "https://app.rastrocode.site/zapi/config"
+      },
+      {
+        "text": "digitalbusiness777",
+        "href": "https://app.rastrocode.site/integracoes#"
+      },
+      {
+        "text": "Configurar Integração",
+        "href": "https://app.rastrocode.site/integracoes#"
+      },
+      {
+        "text": "Configurar Checkouts",
+        "href": "https://app.rastrocode.site/integracoes#"
+      },
+      {
+        "text": "Configurar API",
+        "href": "https://app.rastrocode.site/integracoes#"
+      }
+    ],
+    "tables": [],
+    "alerts": [],
+    "bodySample": "3 digitalbusiness777 Integrações Conecte sua loja e automatize notificações para seus clientes PLATAFORMAS DISPONÍVEIS RECOMENDADO Shopify Integre sua loja Shopify para enviar automaticamente códigos de rastreamento e notificações de entrega. Webhook automático Rastreio direto no pedido Notificações automáticas Configurar Integração Checkouts Conecte seu checkout de pagamentos e receba pedidos automaticamente no sistema. Receba pedidos via webhook Configuração simples Vega, Zedy, Luna, Adoorei, ggCheckout Configurar Checkouts NOVO API Pública Envie pedidos via REST API do seu sistema próprio, site custom ou plataforma Lovable. Integre qualquer sistema Rastreio + NFE automáticos Compatível com Lovable Configurar API STATUS DAS INTEGRAÇÕES Nenhuma integração ativa Configure uma plataforma acima para começar",
+    "name": "Integracoes",
+    "path": "/integracoes",
+    "screenshot": "screenshots/integracoes.png"
+  },
+  {
+    "url": "https://app.rastrocode.site/dados-nf",
+    "title": "RastroCode®️ - Gerador de Rastreios",
+    "headings": [
+      {
+        "level": "h3",
+        "text": "digitalbusiness777"
+      },
+      {
+        "level": "h1",
+        "text": "Configuração da Nota Fiscal"
+      },
+      {
+        "level": "h3",
+        "text": "Dados da Empresa"
+      },
+      {
+        "level": "h3",
+        "text": "Endereço da Empresa"
+      }
+    ],
+    "buttons": [
+      "3",
+      "Limpar Dados",
+      "Salvar Configuração"
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "00.000.000/0000-00",
+        "value": "49.563.479/0001-63"
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "Digite a inscrição estadual",
+        "value": ""
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "Digite o nome ou razão social da empresa",
+        "value": "Queijos do Mineiro LTDA"
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "00000-000",
+        "value": "37902-377"
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "Nome da rua, avenida, etc.",
+        "value": "Rua Três Corações"
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "123",
+        "value": "454"
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "Nome do bairro",
+        "value": "Exposição"
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "Nome da cidade",
+        "value": "Passos"
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "label": "state",
+        "value": "MG"
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "Apartamento, sala, andar, etc.",
+        "value": ""
+      }
+    ],
+    "links": [
+      {
+        "text": "",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Dashboard",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Afiliados",
+        "href": "https://app.rastrocode.site/indique"
+      },
+      {
+        "text": "Nova Recarga",
+        "href": "https://app.rastrocode.site/novarecarga"
+      },
+      {
+        "text": "Histórico",
+        "href": "https://app.rastrocode.site/extract"
+      },
+      {
+        "text": "Envios",
+        "href": "https://app.rastrocode.site/envios"
+      },
+      {
+        "text": "Pedidos Manuais",
+        "href": "https://app.rastrocode.site/pedidos-manuais"
+      },
+      {
+        "text": "Integrações",
+        "href": "https://app.rastrocode.site/integracoes"
+      },
+      {
+        "text": "Nota Fiscal",
+        "href": "https://app.rastrocode.site/dados-nf"
+      },
+      {
+        "text": "Postagem",
+        "href": "https://app.rastrocode.site/postagem"
+      },
+      {
+        "text": "Taxação",
+        "href": "https://app.rastrocode.site/taxacao"
+      },
+      {
+        "text": "Widget",
+        "href": "https://app.rastrocode.site/widget-config"
+      },
+      {
+        "text": "Api WhatsApp",
+        "href": "https://app.rastrocode.site/zapi/config"
+      },
+      {
+        "text": "digitalbusiness777",
+        "href": "https://app.rastrocode.site/dados-nf#"
+      },
+      {
+        "text": "Ver Exemplo",
+        "href": "https://app.rastrocode.site/nfepreview/0"
+      }
+    ],
+    "tables": [],
+    "alerts": [],
+    "bodySample": "3 digitalbusiness777 Configuração da Nota Fiscal Configure os dados da sua empresa para emissão das notas fiscais Dados da Empresa Informações básicas para emissão da nota fiscal CNPJ * Inscrição Estadual (Opcional) Nome/Razão Social * Endereço da Empresa Endereço fiscal da empresa CEP * Endereço * Número * Bairro * Município * UF * Selecione o estado Acre Alagoas Amapá Amazonas Bahia Ceará Distrito Federal Espírito Santo Goiás Maranhão Mato Grosso Mato Grosso do Sul Minas Gerais Pará Paraíba Paraná Pernambuco Piauí Rio de Janeiro Rio Grande do Norte Rio Grande do Sul Rondônia Roraima Santa Catarina São Paulo Sergipe Tocantins Complemento (Opcional) Limpar Dados Ver Exemplo Salvar Configuração",
+    "name": "Nota Fiscal",
+    "path": "/dados-nf",
+    "screenshot": "screenshots/dados-nf.png"
+  },
+  {
+    "url": "https://app.rastrocode.site/postagem",
+    "title": "RastroCode®️ - Gerador de Rastreios",
+    "headings": [
+      {
+        "level": "h3",
+        "text": "digitalbusiness777"
+      },
+      {
+        "level": "h1",
+        "text": "Configuração de Postagem"
+      },
+      {
+        "level": "h2",
+        "text": "Transportadoras"
+      },
+      {
+        "level": "h2",
+        "text": "Tipo de Postagem"
+      },
+      {
+        "level": "h2",
+        "text": "Origem do Envio"
+      },
+      {
+        "level": "h2",
+        "text": "Prazo de Entrega"
+      },
+      {
+        "level": "h3",
+        "text": "Preview"
+      }
+    ],
+    "buttons": [
+      "3",
+      "Preview",
+      "Preview",
+      "Salvar Configurações",
+      "Página Inicial",
+      "Página de Rastreio",
+      "Pedido Taxado"
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "radio",
+        "label": "transportadora",
+        "value": "corvia"
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "label": "transportadora",
+        "value": "rodoipa"
+      },
+      {
+        "tag": "select",
+        "type": "",
+        "label": "tipoPostagem",
+        "value": "nacional"
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "Ex: São Paulo",
+        "value": "Passos"
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "SP",
+        "value": "MG"
+      },
+      {
+        "tag": "input",
+        "type": "number",
+        "label": "30",
+        "value": "15"
+      }
+    ],
+    "links": [
+      {
+        "text": "",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Dashboard",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Afiliados",
+        "href": "https://app.rastrocode.site/indique"
+      },
+      {
+        "text": "Nova Recarga",
+        "href": "https://app.rastrocode.site/novarecarga"
+      },
+      {
+        "text": "Histórico",
+        "href": "https://app.rastrocode.site/extract"
+      },
+      {
+        "text": "Envios",
+        "href": "https://app.rastrocode.site/envios"
+      },
+      {
+        "text": "Pedidos Manuais",
+        "href": "https://app.rastrocode.site/pedidos-manuais"
+      },
+      {
+        "text": "Integrações",
+        "href": "https://app.rastrocode.site/integracoes"
+      },
+      {
+        "text": "Nota Fiscal",
+        "href": "https://app.rastrocode.site/dados-nf"
+      },
+      {
+        "text": "Postagem",
+        "href": "https://app.rastrocode.site/postagem"
+      },
+      {
+        "text": "Taxação",
+        "href": "https://app.rastrocode.site/taxacao"
+      },
+      {
+        "text": "Widget",
+        "href": "https://app.rastrocode.site/widget-config"
+      },
+      {
+        "text": "Api WhatsApp",
+        "href": "https://app.rastrocode.site/zapi/config"
+      },
+      {
+        "text": "digitalbusiness777",
+        "href": "https://app.rastrocode.site/postagem#"
+      }
+    ],
+    "tables": [],
+    "alerts": [],
+    "bodySample": "3 digitalbusiness777 Configuração de Postagem As informações aparecerão exatamente como digitadas para seus clientes. Revise cuidadosamente antes de salvar. Transportadoras Selecione a transportadora disponível Corvia Logística corvialogistica.com Ativo Preview RodoIpa Transportes rodoipatrans.com Ativo Preview Tipo de Postagem Defina se os envios são nacionais ou internacionais Selecione o tipo de envio Internacional (Recomendado) Nacional Origem do Envio Informe a localização de origem dos seus produtos Cidade UF Prazo de Entrega Configure o tempo estimado para entrega dos pedidos Dias úteis para entrega Sugestão: Configure 15 dias úteis para entregas nacionais e 30 dias úteis para entregas internacionais Salvar Configurações Preview Escolha qual página deseja visualizar: Página Inicial Página de Rastreio Pedido Taxado",
+    "name": "Postagem",
+    "path": "/postagem",
+    "screenshot": "screenshots/postagem.png"
+  },
+  {
+    "url": "https://app.rastrocode.site/taxacao",
+    "title": "RastroCode®️ - Gerador de Rastreios",
+    "headings": [
+      {
+        "level": "h3",
+        "text": "digitalbusiness777"
+      },
+      {
+        "level": "h1",
+        "text": "Configuração de Taxação"
+      },
+      {
+        "level": "h3",
+        "text": "Funcionalidade Gratuita Incluída"
+      },
+      {
+        "level": "h2",
+        "text": "Como Funciona?"
+      },
+      {
+        "level": "h3",
+        "text": "1. Envio Criado"
+      },
+      {
+        "level": "h3",
+        "text": "2. Taxa de Reenvio"
+      },
+      {
+        "level": "h3",
+        "text": "3. E-mail Enviado"
+      },
+      {
+        "level": "h3",
+        "text": "4. Pagamento Recebido"
+      }
+    ],
+    "buttons": [
+      "3",
+      "SALVAR CONFIGURAÇÕES",
+      "Limpar Dados"
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "radio",
+        "label": "payment_method",
+        "value": "url"
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "label": "payment_method",
+        "value": "pix"
+      },
+      {
+        "tag": "input",
+        "type": "url",
+        "label": "https://seusite.com/pagamento",
+        "value": "https://checkout.finalizacaodepagamento.online/VCCL1O8SCH8D"
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "0,00",
+        "value": "47.12"
+      }
+    ],
+    "links": [
+      {
+        "text": "",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Dashboard",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Afiliados",
+        "href": "https://app.rastrocode.site/indique"
+      },
+      {
+        "text": "Nova Recarga",
+        "href": "https://app.rastrocode.site/novarecarga"
+      },
+      {
+        "text": "Histórico",
+        "href": "https://app.rastrocode.site/extract"
+      },
+      {
+        "text": "Envios",
+        "href": "https://app.rastrocode.site/envios"
+      },
+      {
+        "text": "Pedidos Manuais",
+        "href": "https://app.rastrocode.site/pedidos-manuais"
+      },
+      {
+        "text": "Integrações",
+        "href": "https://app.rastrocode.site/integracoes"
+      },
+      {
+        "text": "Nota Fiscal",
+        "href": "https://app.rastrocode.site/dados-nf"
+      },
+      {
+        "text": "Postagem",
+        "href": "https://app.rastrocode.site/postagem"
+      },
+      {
+        "text": "Taxação",
+        "href": "https://app.rastrocode.site/taxacao"
+      },
+      {
+        "text": "Widget",
+        "href": "https://app.rastrocode.site/widget-config"
+      },
+      {
+        "text": "Api WhatsApp",
+        "href": "https://app.rastrocode.site/zapi/config"
+      },
+      {
+        "text": "digitalbusiness777",
+        "href": "https://app.rastrocode.site/taxacao#"
+      }
+    ],
+    "tables": [],
+    "alerts": [],
+    "bodySample": "3 digitalbusiness777 Configuração de Taxação Funcionalidade Gratuita Incluída Sistema automatizado para cobrança de taxas sem custos adicionais Método de Recebimento URL de Pagamento Link para página de checkout PIX QR Code Pagamento direto via PIX URL de Pagamento Insira aqui a URL de pagamento que será enviada ao seu cliente Valor da Taxa R$ Informe o valor que será cobrado do cliente (ex: R$47,85) SALVAR CONFIGURAÇÕES Limpar Dados Como Funciona? 1. Envio Criado Cliente recebe código de rastreio e acompanha normalmente 2. Taxa de Reenvio Taxa aparece no final do percurso do código na página de rastreio 3. E-mail Enviado Cliente recebe e-mail automático com link para pagamento da taxa 4. Pagamento Recebido Cliente paga e valor vai direto para você",
+    "name": "Taxacao",
+    "path": "/taxacao",
+    "screenshot": "screenshots/taxacao.png"
+  },
+  {
+    "url": "https://app.rastrocode.site/widget-config",
+    "title": "RastroCode®️ - Gerador de Rastreios",
+    "headings": [
+      {
+        "level": "h3",
+        "text": "digitalbusiness777"
+      },
+      {
+        "level": "h2",
+        "text": "Widget de Rastreio"
+      },
+      {
+        "level": "h3",
+        "text": "Personalizar Widget"
+      },
+      {
+        "level": "h3",
+        "text": "Preview do Widget"
+      },
+      {
+        "level": "h3",
+        "text": "Código de Incorporação"
+      },
+      {
+        "level": "h3",
+        "text": "Como Adicionar no Shopify"
+      }
+    ],
+    "buttons": [
+      "3",
+      "Salvar Configurações",
+      "Buscar Pedidos",
+      "Copiar Código"
+    ],
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "#10b981",
+        "value": "#10b981"
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "widget_title",
+        "value": "Rastrear seu pedido"
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "widget_subtitle",
+        "value": "Acompanhe seu pedido em tempo real"
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "button_text",
+        "value": "Buscar Pedidos"
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "input_placeholder",
+        "value": "Digite seu código de rastreio"
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "label": "Digite seu código de rastreio",
+        "value": ""
+      }
+    ],
+    "links": [
+      {
+        "text": "",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Dashboard",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Afiliados",
+        "href": "https://app.rastrocode.site/indique"
+      },
+      {
+        "text": "Nova Recarga",
+        "href": "https://app.rastrocode.site/novarecarga"
+      },
+      {
+        "text": "Histórico",
+        "href": "https://app.rastrocode.site/extract"
+      },
+      {
+        "text": "Envios",
+        "href": "https://app.rastrocode.site/envios"
+      },
+      {
+        "text": "Pedidos Manuais",
+        "href": "https://app.rastrocode.site/pedidos-manuais"
+      },
+      {
+        "text": "Integrações",
+        "href": "https://app.rastrocode.site/integracoes"
+      },
+      {
+        "text": "Nota Fiscal",
+        "href": "https://app.rastrocode.site/dados-nf"
+      },
+      {
+        "text": "Postagem",
+        "href": "https://app.rastrocode.site/postagem"
+      },
+      {
+        "text": "Taxação",
+        "href": "https://app.rastrocode.site/taxacao"
+      },
+      {
+        "text": "Widget",
+        "href": "https://app.rastrocode.site/widget-config"
+      },
+      {
+        "text": "Api WhatsApp",
+        "href": "https://app.rastrocode.site/zapi/config"
+      },
+      {
+        "text": "digitalbusiness777",
+        "href": "https://app.rastrocode.site/widget-config#"
+      }
+    ],
+    "tables": [],
+    "alerts": [],
+    "bodySample": "3 digitalbusiness777 Widget de Rastreio Personalize e incorpore o widget de rastreamento no seu site Widget Ativo Widget habilitado no seu site Personalizar Widget Configure a aparência do widget COR PRINCIPAL Código hexadecimal (ex: #212529, #0fc090) TÍTULO DO WIDGET SUBTÍTULO TEXTO DO BOTÃO PLACEHOLDER DO CAMPO Salvar Configurações Preview do Widget Visualização em tempo real Rastrear seu pedido Acompanhe seu pedido em tempo real Buscar Pedidos Código de Incorporação Copie e cole no HTML do seu site Shopify Copiar Código <div id=\"rastro-widget\"></div> <script> (function() { var script = document.createElement('script'); script.src = 'https://app.rastrocode.site/widget/8c7e4ff0-beb5-11f0-853e-0050565c05b3.js'; script.async = true; document.head.appendChild(script); })(); </script> Como Adicionar no Shopify Siga o passo-a-passo para instalar o widget 1 Vá em Loja Virtual → Páginas (Online Store → Pages) 2 Clique em \"Criar página\" (Add page) 3 Configure o nome \"Rastrear Pedido\" e visibilidade \"Visível\" 4 Clique em \"Show HTML\" (</>) → Cole o código → Salve 5 Adicione em Navigation para aparecer no menu da loja",
+    "name": "Widget",
+    "path": "/widget-config",
+    "screenshot": "screenshots/widget-config.png"
+  },
+  {
+    "url": "https://app.rastrocode.site/zapi/config",
+    "title": "RastroCode®️ - Gerador de Rastreios",
+    "headings": [
+      {
+        "level": "h3",
+        "text": "digitalbusiness777"
+      },
+      {
+        "level": "h2",
+        "text": "Configurar WhatsApp"
+      },
+      {
+        "level": "h3",
+        "text": "Status da Conexão"
+      },
+      {
+        "level": "h3",
+        "text": "Configurar Notificações"
+      },
+      {
+        "level": "h3",
+        "text": "Teste de Mensagens"
+      }
+    ],
+    "buttons": [
+      "3",
+      "Conectar Z-API",
+      "Como Funciona?",
+      "Editar Mensagem",
+      "Editar Mensagem",
+      "Editar Mensagem",
+      "Salvar Configurações"
+    ],
+    "inputs": [],
+    "links": [
+      {
+        "text": "",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Dashboard",
+        "href": "https://app.rastrocode.site/dashboard"
+      },
+      {
+        "text": "Afiliados",
+        "href": "https://app.rastrocode.site/indique"
+      },
+      {
+        "text": "Nova Recarga",
+        "href": "https://app.rastrocode.site/novarecarga"
+      },
+      {
+        "text": "Histórico",
+        "href": "https://app.rastrocode.site/extract"
+      },
+      {
+        "text": "Envios",
+        "href": "https://app.rastrocode.site/envios"
+      },
+      {
+        "text": "Pedidos Manuais",
+        "href": "https://app.rastrocode.site/pedidos-manuais"
+      },
+      {
+        "text": "Integrações",
+        "href": "https://app.rastrocode.site/integracoes"
+      },
+      {
+        "text": "Nota Fiscal",
+        "href": "https://app.rastrocode.site/dados-nf"
+      },
+      {
+        "text": "Postagem",
+        "href": "https://app.rastrocode.site/postagem"
+      },
+      {
+        "text": "Taxação",
+        "href": "https://app.rastrocode.site/taxacao"
+      },
+      {
+        "text": "Widget",
+        "href": "https://app.rastrocode.site/widget-config"
+      },
+      {
+        "text": "Api WhatsApp",
+        "href": "https://app.rastrocode.site/zapi/config"
+      },
+      {
+        "text": "digitalbusiness777",
+        "href": "https://app.rastrocode.site/zapi/config#"
+      }
+    ],
+    "tables": [],
+    "alerts": [],
+    "bodySample": "3 digitalbusiness777 Configurar WhatsApp Configure notificações automáticas via WhatsApp Z-API para seus clientes Desconectado Status da Conexão Gerencie sua conexão WhatsApp via Z-API WhatsApp desconectado Configure suas credenciais Z-API para enviar mensagens automaticamente Conectar Z-API Como Funciona? Configurar Notificações Escolha quais mensagens serão enviadas automaticamente Código de Rastreamento Notifica quando o produto é postado Olá {nome}! Seu produto foi postado... Editar Mensagem Nota Fiscal Eletrônica Envia o PDF da nota fiscal Olá {nome}! Segue em anexo a nota fiscal da sua compra em PDF... Editar Mensagem Taxa de Reenvio Notifica sobre pendência após prazo ATUALIZAÇÃO URGENTE - Pendência na transportadora... Editar Mensagem Salvar Configurações Teste de Mensagens Envie uma mensagem de teste para verificar a integração Conecte o WhatsApp para enviar testes Cliente Online Digite uma mensagem para ver o preview",
+    "name": "Api WhatsApp",
+    "path": "/zapi/config",
+    "screenshot": "screenshots/config.png"
+  }
+]
